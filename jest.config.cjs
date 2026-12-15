@@ -1,0 +1,1 @@
+module.exports={testEnvironment:"jsdom",transform:{"^.+\\.[jt]sx?$":"babel-jest"},setupFilesAfterEnv:["<rootDir>/src/setupTests.js"],testMatch:["**/*.test.js","**/*.test.jsx"],collectCoverageFrom:["src/App.jsx","src/api.js"],coverageThreshold:{global:{statements:70,functions:70,lines:70}}};
